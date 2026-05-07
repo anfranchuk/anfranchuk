@@ -4,9 +4,9 @@ Fullstack Engineer focused on building scalable, reliable, and production-ready 
 
 Primarily working with Python, React, and modern backend infrastructure.
 
-🏆 Prize winner of multiple hackathons
-🏢 Engineer behind various large-scale corporate products
-⚙️ Experienced with Docker, Kubernetes, CI/CD, and cloud-native workflows
+🏆 Prize winner of multiple hackathons    
+🏢 Engineer behind various large-scale corporate products    
+⚙️ Experienced with Docker, Kubernetes, CI/CD, and cloud-native workflows    
 
 Currently working on agentic systems and automation-driven products.
 
