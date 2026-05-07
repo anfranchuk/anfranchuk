@@ -1,17 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Artem 👋
 
-<!--
-**anfranchuk/anfranchuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack Engineer focused on building scalable, reliable, and production-ready systems.
 
-Here are some ideas to get you started:
+Primarily working with Python, React, and modern backend infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![](https://komarev.com/ghpvc/?username=anfranchuk)
+🏆 Prize winner of multiple hackathons
+🏢 Engineer behind various large-scale corporate products
+⚙️ Experienced with Docker, Kubernetes, CI/CD, and cloud-native workflows
+
+Currently working on agentic systems and automation-driven products.
+
+I enjoy designing systems that stay maintainable as they scale.
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=anfranchuk)](https://git.io/streak-stats)
